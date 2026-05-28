@@ -2,6 +2,10 @@
 
 Repositorio del frontend para el **Curso de Supabase de Platzi**. Una aplicación inspirada en Instagram construida con [Next.js](https://nextjs.org) y [Supabase](https://supabase.com) como backend.
 
+## Demo del Proyecto
+
+https://github.com/user-attachments/assets/addf2f90-3cee-490e-92be-9976b9b08a36
+
 ## Tecnologías
 
 - **Frontend:** Next.js
