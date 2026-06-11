@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:health": "node scripts/test-health.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.86.0",
